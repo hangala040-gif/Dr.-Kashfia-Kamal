@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Kashfia Kamal — Specialist Neurosurgeon",
+  "description": "Portfolio and clinical consultation portal for Dr. Kashfia Kamal, Specialist Neurosurgeon (MBBS, BCS, MS in Neurosurgery) in Chattogram, Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
